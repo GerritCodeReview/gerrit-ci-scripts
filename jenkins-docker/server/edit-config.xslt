@@ -33,6 +33,7 @@
         <xsl:element name="clientId"><xsl:value-of select="$oauth-client-id"/></xsl:element>
         <xsl:element name="clientSecret"><xsl:value-of select="$oauth-client-secret"/></xsl:element>
         <xsl:element name="oauthScopes">read:org,user:email</xsl:element>
+        <xsl:copy-of select="allowedGroups"/>
      </xsl:element>
   </xsl:template>
 
