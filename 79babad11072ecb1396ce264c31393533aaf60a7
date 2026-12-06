@@ -1,0 +1,78 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "30233871_7e780d13",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 3
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1029953
+      },
+      "writtenOn": "2026-12-06T16:54:43Z",
+      "side": 1,
+      "message": "Change needs to be rebased.",
+      "revId": "79babad11072ecb1396ce264c31393533aaf60a7",
+      "serverId": "173816e5-2b9a-37c3-8a2e-48639d4f1153"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "f03bd4c1_439d4566",
+        "filename": "jenkins/gerrit-bazel-plugin-quota.yaml",
+        "patchSetId": 3
+      },
+      "lineNbr": 3,
+      "author": {
+        "id": 1029953
+      },
+      "writtenOn": "2026-12-06T16:54:43Z",
+      "side": 1,
+      "message": "```suggestion\n    jobs:\n      - \u0027plugin-{name}-bazel-{branch}\u0027:\n          branch:\n            - master\n```",
+      "revId": "79babad11072ecb1396ce264c31393533aaf60a7",
+      "serverId": "173816e5-2b9a-37c3-8a2e-48639d4f1153"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "c3f8c32f_7250468a",
+        "filename": "jenkins/gerrit-bazel-plugin-quota.yaml",
+        "patchSetId": 3
+      },
+      "lineNbr": 4,
+      "author": {
+        "id": 1029953
+      },
+      "writtenOn": "2026-12-06T16:54:43Z",
+      "side": 1,
+      "message": "```suggestion\n      - \u0027plugin-{name}-bazel-{branch}-{gerrit-branch}\u0027:\n```",
+      "revId": "79babad11072ecb1396ce264c31393533aaf60a7",
+      "serverId": "173816e5-2b9a-37c3-8a2e-48639d4f1153"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "8654dd41_5c893c0a",
+        "filename": "jenkins/gerrit-bazel-plugin-quota.yaml",
+        "patchSetId": 3
+      },
+      "lineNbr": 8,
+      "author": {
+        "id": 1029953
+      },
+      "writtenOn": "2026-12-06T16:54:43Z",
+      "side": 1,
+      "message": "```suggestion\n          gerrit-branch:\n```",
+      "range": {
+        "startLine": 7,
+        "startChar": 0,
+        "endLine": 8,
+        "endChar": 20
+      },
+      "revId": "79babad11072ecb1396ce264c31393533aaf60a7",
+      "serverId": "173816e5-2b9a-37c3-8a2e-48639d4f1153"
+    }
+  ]
+}
