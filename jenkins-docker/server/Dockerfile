@@ -100,6 +100,14 @@ ARG PLUGIN_FILE
 COPY $PLUGIN_FILE $JENKINS_REF/plugins.txt
 RUN jenkins-plugin-cli -f $JENKINS_REF/plugins.txt
 
+RUN cd /tmp && git clone -b stable-597.ve0c3480fcb_d0 https://review.gerrithub.io/GerritForge/github-oauth-plugin && \
+    apt-get install -y maven && \
+    cd /tmp/github-oauth-plugin && mvn install -DskipTests && \
+    cp /tmp/github-oauth-plugin/target/github-oauth.hpi $JENKINS_REF/plugins/github-oauth.jpi
+
+RUN apt-get remove -y maven && \
+    rm -Rf /tmp/github-oauth-plugin
+
 RUN chown -R jenkins:jenkins $JENKINS_REF
 
 ENV DOCKER_GID=993
