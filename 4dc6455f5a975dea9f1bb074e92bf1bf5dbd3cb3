@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "b84228b6_51d9c940",
+        "filename": "jenkins-docker/server/config-external.xml",
+        "patchSetId": 2
+      },
+      "lineNbr": 32,
+      "author": {
+        "id": 1006192
+      },
+      "writtenOn": "2026-12-06T19:47:43Z",
+      "side": 1,
+      "message": "This is the wrong location: this should be set in the XSLT processor.",
+      "range": {
+        "startLine": 32,
+        "startChar": 4,
+        "endLine": 32,
+        "endChar": 61
+      },
+      "revId": "4dc6455f5a975dea9f1bb074e92bf1bf5dbd3cb3",
+      "serverId": "173816e5-2b9a-37c3-8a2e-48639d4f1153"
+    }
+  ]
+}
