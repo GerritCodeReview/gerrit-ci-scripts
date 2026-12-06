@@ -16,6 +16,24 @@
       "message": "I think this might have broken logging in. At least i can\u0027t log in on https://gerrit-ci.gerritforge.com/ anymore. I click the button and just re-shows the same screen.",
       "revId": "a649b6cd898213886399aa53f0a804c1137faaf5",
       "serverId": "173816e5-2b9a-37c3-8a2e-48639d4f1153"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "a23e2220_2c3decb1",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 3
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1006192
+      },
+      "writtenOn": "2026-12-06T22:30:44Z",
+      "side": 1,
+      "message": "No, it means that it works :-)\nI\u0027ll add you to the list of maintainers on GitHub. Visit GitHub.com and accept my invitation to join the Team.",
+      "parentUuid": "3505df9a_f5599f19",
+      "revId": "a649b6cd898213886399aa53f0a804c1137faaf5",
+      "serverId": "173816e5-2b9a-37c3-8a2e-48639d4f1153"
     }
   ],
   "submitRequirementResults": [
