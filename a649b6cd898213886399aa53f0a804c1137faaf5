@@ -1,5 +1,23 @@
 {
-  "comments": [],
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "3505df9a_f5599f19",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 3
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1029953
+      },
+      "writtenOn": "2026-12-06T22:26:41Z",
+      "side": 1,
+      "message": "I think this might have broken logging in. At least i can\u0027t log in on https://gerrit-ci.gerritforge.com/ anymore. I click the button and just re-shows the same screen.",
+      "revId": "a649b6cd898213886399aa53f0a804c1137faaf5",
+      "serverId": "173816e5-2b9a-37c3-8a2e-48639d4f1153"
+    }
+  ],
   "submitRequirementResults": [
     {
       "submitRequirement": {
