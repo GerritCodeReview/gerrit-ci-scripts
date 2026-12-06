@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "b9738630_a5339c4b",
+        "filename": "jenkins-docker/server/Dockerfile",
+        "patchSetId": 1
+      },
+      "lineNbr": 103,
+      "author": {
+        "id": 1006192
+      },
+      "writtenOn": "2026-12-06T19:17:51Z",
+      "side": 1,
+      "message": "The current user is `root` as defined in L4.",
+      "range": {
+        "startLine": 102,
+        "startChar": 0,
+        "endLine": 103,
+        "endChar": 9
+      },
+      "revId": "3c948332b0bfcb72e417a75619cff3d6ea464262",
+      "serverId": "173816e5-2b9a-37c3-8a2e-48639d4f1153"
+    }
+  ]
+}
